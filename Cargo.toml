@@ -1,0 +1,26 @@
+[workspace]
+members = [".", "crates/ast", "crates/lang", "crates/compiler", "crates/runtime"]
+resolver = "2"
+
+[package]
+name = "justbullet"
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+ariadne = "0.6.0"
+chumsky = "0.12.0"
+logos = "0.16.1"
+regex = "1"
+rquest = "5.1.0"
+scraper = "0.26.0"
+serde_json = "1"
+tokio = { version = "1.50.0", features = ["full"] }
+
+[dependencies]
+justbullet-lang = { path = "crates/lang" }
+rquest = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+proptest = "1.11.0"
