@@ -1,0 +1,10 @@
+[package]
+name = "justbullet-lang"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ariadne = { workspace = true }
+chumsky = { workspace = true }
+justbullet-ast = { path = "../ast" }
+logos = { workspace = true }
